@@ -2,7 +2,7 @@
       font-family: verdana, sans-serif;
       background-color: #AED6CF;
       align-items: center;
-       margin: 0;
+      margin: 0;
       height: 100vh;
 
       background: repeating-linear-gradient(
@@ -135,6 +135,7 @@ footer{
     background-color: #91ADC8;
     padding: 20px;
     text-align: right;
+    border: solid 2px black;
 }
 .footerparag{
     text-align: left;
@@ -288,3 +289,4 @@ footer a:hover{
 }
 
   /* Background cause its boring */
+

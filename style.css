@@ -1,0 +1,290 @@
+  body{
+      font-family: verdana, sans-serif;
+      background-color: #AED6CF;
+      align-items: center;
+       margin: 0;
+      height: 100vh;
+
+      background: repeating-linear-gradient(
+        45deg,     
+        #7AAACE,    
+        #7AAACE 30px,
+        #4da6ff 30px,  
+        #4da6ff 60px
+      );
+      background-attachment: fixed;
+      background-repeat: repeat;
+    }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Buong navigation bar*/
+.navigationbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: darkblue;
+  padding: 18px 30px;
+  color: white;
+}
+.guide{
+  padding-right: 600px;
+}
+
+.Title {
+  font-size: 22px;
+  font-weight: bold;
+  font-color: darkblue;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links li {
+  margin: 10px 0;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.Layout {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* This is how it became responsive */
+  .nav-links {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #222;
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    display: none;
+  }
+
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .Layout {
+    display: block;
+  }
+
+/* Paragraph tas Image */
+
+  .Home{
+    text-align: center ;
+    padding: 25px;
+  }
+  .About{
+    text-align: center;
+  }
+  .image{
+    padding: 25px;
+  }
+  .secret{
+  text-align: center;
+  padding: 50px;
+  }
+
+
+/* table tennis ye */
+
+  .table-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    background-color: #6DC3BB;
+}
+
+th{
+    background-color: #739EC9;
+}
+
+/* peak footer */
+
+footer{
+    background-color: #91ADC8;
+    padding: 20px;
+    text-align: right;
+}
+.footerparag{
+    text-align: left;
+    font-size: 20px;
+}
+
+footer a{
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 19px;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+@media (max-width:600px){
+    footer a{
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+
+/* PAGE 2 BABYYYYYYYYYYYYY */
+  .gamemechanics{
+      text-align: center;
+      padding: 30px;
+  }
+
+/* the main event...THE VIDEOS :O */
+
+  .techparag{
+    font-size: 40px;
+    padding: 20px;
+  }
+
+  .normal{
+    text-align: left;
+  }
+
+  .grid-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+  .grid-item{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    background-color: #91ADC8;
+}
+
+  .grid-item video{
+    width: 100%;
+    height: auto;
+}
+ 
+
+ /* PAGE 3 IM ALMOST DONE GANG */
+
+   .creators{
+    text-align: center;
+    padding: 30px;
+  }
+
+  .grid-containerpg3{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.grid-itempg3{
+    border: solid 2px black;
+    text-align: center;
+    background: #91ADC8;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.grid-itempg3 img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.descriptionpg3{
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px){
+    .grid-containerpg3{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Contact Box last one */
+
+  .contact-box {
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin:50px auto ;
+}
+  .contactpara{
+    text-align: center;
+  }
+
+  .Contact {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+  textarea {
+    resize: none;
+    height: 100px;
+}
+
+  button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+  button:hover {
+    background: #45a049;
+}
+
+  @media (max-width: 500px) {
+    .contact-box {
+    padding: 15px;
+}
+
+  /* Background cause its boring */
